@@ -1,0 +1,18 @@
+# Dados baixados e gerados (refaça com python/prepara_dados.py)
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Power BI: cópia antiga e arquivos temporários
+powerbi/seguranca_publica_ms.pbix
+*.pbix.bak
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
