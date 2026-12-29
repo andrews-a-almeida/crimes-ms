@@ -5,6 +5,10 @@ Painel em **Power BI** sobre os crimes violentos letais intencionais (CVLI) em M
 ![Página Visão geral](docs/img/visao_geral.png)
 ![Página Onde](docs/img/onde.png)
 
+Ao escolher um município no filtro, o mapa destaca a cidade e a tabela mostra os 10 bairros com mais ocorrências. No exemplo abaixo, Campo Grande:
+
+![Página Onde com Campo Grande selecionado](docs/img/exemplo.png)
+
 ## Como funciona o fluxo
 
 ```
